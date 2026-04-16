@@ -1,0 +1,9 @@
+streamlit
+opencv-python
+numpy
+pillow
+ultralytics
+librosa
+soundfile
+mediapipe
+scikit-learn
